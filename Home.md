@@ -2,7 +2,7 @@
 Download the stasm_util binary for your platform and replace `face_morpher\bin\stasm_util`.  
 
 * [Mac OS 10.X](https://github.com/alyssaq/face_morpher/raw/binaries/mac/stasm_util)
-* [Linux Ubuntu 14.04](https://github.com/alyssaq/face_morpher/raw/binaries/ubuntu/stasm_util) (Thanks @glauco) 
+* [Linux Ubuntu 14.04](https://github.com/alyssaq/face_morpher/raw/binaries/ubuntu/stasm_util) (Thanks [@glauco](https://github.com/glauco)) 
 
 If you do not see a binary for your os, please build it using the scripts here:
 <https://github.com/alyssaq/stasm_build>. 
