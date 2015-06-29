@@ -1,3 +1,4 @@
+[Stasm](http://www.milbo.users.sonic.net/stasm): face points detector
 Download the stasm_util binary for your platform and replace `face_morpher\bin\stasm_util`.  
 
 * [Mac OS 10.X](https://github.com/alyssaq/face_morpher/raw/binaries/mac/stasm_util)
